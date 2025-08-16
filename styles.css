@@ -1,0 +1,28 @@
+body{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+button{
+    margin-bottom: 20px;
+}
+#container{
+    display: flex;
+    flex-wrap: wrap;
+    height: 500px;
+    width: 500px;
+    border: 2px solid black;
+}
+.beforeHover{
+    /* background-color: #25c44c; */
+    border: 1px solid black;
+    /* font-size: 30px; */
+    font-weight: bold;
+    text-align: center;
+    box-sizing: border-box;
+}
+.hovered{
+    background-color: red;
+}
